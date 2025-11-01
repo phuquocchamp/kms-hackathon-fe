@@ -1,0 +1,834 @@
+{
+  "status": "completed",
+  "jd_analysis": {
+      "basic_info": {
+          "job_title": "Java Software Engineer",
+          "company": "KMS Technology",
+          "location": "Ho Chi Minh",
+          "job_type": "Full-time",
+          "employment_type": "Hybrid work",
+          "experience_level": "Junior",
+          "salary_range": null
+      },
+      "role_details": {
+          "department": "Engineering",
+          "summary": "Java Software Engineer responsible for developing enterprise-level web applications, leveraging Agile methodologies and strong Java knowledge.",
+          "key_responsibilities": [
+              "Develop enterprise-level web applications in Java.",
+              "Work in Agile development methodologies (Scrum, XP, Kanban).",
+              "Gain deep knowledge of project technologies.",
+              "Adapt quickly to new technologies with minimum guidance."
+          ],
+          "success_metrics": []
+      },
+      "technical_requirements": {
+          "programming_languages": [
+              "Java"
+          ],
+          "frameworks_tools": [
+              "Spring",
+              "Spring Boot",
+              "Hibernate",
+              "JPA"
+          ],
+          "platforms": [],
+          "certifications": [],
+          "experience_years": {
+              "required": 1,
+              "preferred": 2
+          }
+      },
+      "qualifications": {
+          "must_have": [
+              "Bachelor's degree in Computer Science or related field",
+              "Intermediate level of English",
+              "Experience with Java web-based technologies"
+          ],
+          "nice_to_have": [
+              "Experience with HTML, CSS, JavaScript",
+              "Experience with front-end frameworks (ReactJS, Angular, VueJS)",
+              "Experience in cloud environments (AWS, Azure, GCP)",
+              "Experience with CI/CD pipelines"
+          ],
+          "education": "Bachelor's Degree in Computer Science, Information Technology, or related field",
+          "certifications": []
+      },
+      "skills_analysis": {
+          "hard_skills": [
+              "Java programming",
+              "Spring framework expertise",
+              "Object-oriented programming (OOP) principles"
+          ],
+          "soft_skills": [
+              "Quick learner",
+              "Ability to work independently",
+              "Adaptability to new technologies"
+          ],
+          "domain_expertise": [
+              "Enterprise software development",
+              "Healthcare and BFSI technology solutions"
+          ],
+          "skill_priority": {
+              "critical": [
+                  "Java",
+                  "Spring",
+                  "OOP principles"
+              ],
+              "important": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript"
+              ],
+              "beneficial": [
+                  "CI/CD",
+                  "Cloud environments"
+              ]
+          }
+      },
+      "company_culture": {
+          "company_size": "",
+          "values": [
+              "Commitment to community impact",
+              "Mastery of technology solutions",
+              "Collaboration for mutual success"
+          ],
+          "benefits": [],
+          "work_environment": "Hybrid work"
+      },
+      "analysis": {
+          "complexity_level": "Moderate",
+          "market_competitiveness": "Moderate",
+          "completeness_score": 1,
+          "red_flags": [
+              "Job description states it is filled and unavailable."
+          ],
+          "missing_info": [
+              "Salary range",
+              "Company size",
+              "Specific benefits offered"
+          ],
+          "key_insights": [
+              "The candidate’s experience exceeds the minimum required experience.",
+              "Candidate has relevant experience in Agile environments."
+          ]
+      },
+      "status": "completed"
+  },
+  "cv_analysis": {
+      "candidate_profile": {
+          "full_name": "Nguyen Quoc Nhat",
+          "email": "quocnhatnguyen@gmail.com",
+          "phone": "",
+          "location": "Ho Chi Minh, Vietnam",
+          "linkedin": "",
+          "github": ""
+      },
+      "professional_summary": {
+          "title": "Java Developer",
+          "years_experience": 3,
+          "summary": "Java Developer with 3 years of hands-on experience in developing enterprise-level web applications in the insurance domain. Proficient in Java, Spring ecosystem, and SQL databases. Experienced in both backend and frontend development, working with international teams, and delivering high-quality code in Agile environments. Quick learner, responsible, and enthusiastic about learning new technologies.",
+          "key_achievements": [
+              "Led development for a major feature set including backend logic and report generation.",
+              "Designed and developed multiple modules supporting insurance claims, improving processing efficiency by 20%."
+          ]
+      },
+      "work_experience": [
+          {
+              "company": "DXC Technology",
+              "position": "Software Developer",
+              "duration": "June 2022 – Present",
+              "responsibilities": [
+                  "Owned the Functional Specification Document (FSD) for multiple features.",
+                  "Communicated with the onshore team to gather and clarify requirements.",
+                  "Led a team of 3 developers: assigned tasks, provided guidance, and reviewed code.",
+                  "Delivered presentations to stakeholders (QC, BA) about implemented features and business flows.",
+                  "Designed new functionalities and implemented backend logic.",
+                  "Designed Jasper Reports templates and worked on XML data mapping.",
+                  "Involved in the database design process."
+              ],
+              "achievements": [],
+              "technologies": [
+                  "Java 17+",
+                  "Spring Boot",
+                  "SQL Server",
+                  "Maven",
+                  "Jasper Report",
+                  "HTML",
+                  "CSS",
+                  "JS",
+                  "Bootstrap",
+                  "Git",
+                  "Agile",
+                  "Scrum"
+              ]
+          },
+          {
+              "company": "Allianz Philippines",
+              "position": "Software Developer",
+              "duration": "Oct 2023 – May 2024",
+              "responsibilities": [
+                  "Planned and worked on multiple features within the Allianz Life Insurance Project."
+              ],
+              "achievements": [],
+              "technologies": []
+          },
+          {
+              "company": "PSMBFI",
+              "position": "Software Developer",
+              "duration": "June 2022 – June 2023",
+              "responsibilities": [
+                  "Developed new screens and features based on customer requirements.",
+                  "Created technical specification documents (TSD).",
+                  "Collaborated with onshore teams to clarify requirements and handle feedback.",
+                  "Designed and integrated Jasper Report templates using XML data sources."
+              ],
+              "achievements": [],
+              "technologies": []
+          },
+          {
+              "company": "Shinhan Life",
+              "position": "Software Developer",
+              "duration": "Aug 2024 – Dec 2024 (Planned/Upcoming)",
+              "responsibilities": [
+                  "Implemented XML structures for Jasper Report templates.",
+                  "Designed and integrated report templates."
+              ],
+              "achievements": [],
+              "technologies": []
+          }
+      ],
+      "education": [
+          {
+              "degree": "Bachelor's Degree in Software Engineering",
+              "institution": "FPT University",
+              "graduation_year": 2022,
+              "gpa": null,
+              "relevant_coursework": []
+          }
+      ],
+      "technical_skills": {
+          "programming_languages": [
+              "Java 8+",
+              "HTML",
+              "CSS",
+              "JavaScript"
+          ],
+          "frameworks_tools": [
+              "Spring",
+              "Spring Boot",
+              "JPA",
+              "Lombok",
+              "Maven",
+              "Jasper Reports",
+              "Bootstrap",
+              "Angular (basic)"
+          ],
+          "platforms": [],
+          "databases": [
+              "SQL Server",
+              "Oracle"
+          ],
+          "certifications": [],
+          "skill_levels": {
+              "Java": "advanced",
+              "Spring": "advanced",
+              "SQL": "intermediate",
+              "HTML": "intermediate",
+              "CSS": "intermediate",
+              "JavaScript": "intermediate"
+          }
+      },
+      "skills_analysis": {
+          "hard_skills": [
+              "Java programming",
+              "Spring framework",
+              "SQL development",
+              "Web development"
+          ],
+          "soft_skills": [
+              "Communication",
+              "Team leadership",
+              "Problem-solving",
+              "Adaptability"
+          ],
+          "domain_expertise": [
+              "Insurance domain"
+          ],
+          "skill_gaps": [
+              "Experience in microservices and cloud environments (Azure/AWS/GCP)",
+              "CI/CD pipelines",
+              "Web security issues"
+          ]
+      },
+      "analysis": {
+          "experience_level": "junior",
+          "completeness_score": 7,
+          "strengths": [
+              "Hands-on experience in Java and Spring ecosystem",
+              "Experience in the insurance domain",
+              "Led teams and projects successfully"
+          ],
+          "weaknesses": [
+              "Lack of experience with some current tech stacks like microservices and cloud-based technologies"
+          ],
+          "red_flags": [
+              "Invalid company associations (KMS Technology and Allianz Philippines are not valid)",
+              "Future employment at Shinhan Life is not confirmed yet"
+          ],
+          "missing_sections": [
+              "Certifications and licenses",
+              "Links to online profiles (LinkedIn/GitHub)"
+          ],
+          "recommendations": [
+              "Consider gaining experience with microservices and cloud environments.",
+              "Obtain relevant certifications to enhance credibility.",
+              "List valid and confirmed employment experiences."
+          ]
+      },
+      "status": "completed"
+  },
+  "skill_matcher": {
+      "overall_match_score": 82,
+      "matched_skills": [
+          {
+              "skill_name": "Java",
+              "confidence_score": 95,
+              "jd_requirement_level": "critical",
+              "cv_proficiency_level": "advanced",
+              "match_quality": "strong",
+              "evidence": [
+                  "3 years of experience in Java development"
+              ]
+          },
+          {
+              "skill_name": "Spring Framework",
+              "confidence_score": 90,
+              "jd_requirement_level": "critical",
+              "cv_proficiency_level": "advanced",
+              "match_quality": "strong",
+              "evidence": [
+                  "Experience with Spring Boot and Spring ecosystem"
+              ]
+          },
+          {
+              "skill_name": "Agile Methodologies",
+              "confidence_score": 88,
+              "jd_requirement_level": "critical",
+              "cv_proficiency_level": "advanced",
+              "match_quality": "strong",
+              "evidence": [
+                  "Hands-on experience in Agile and Scrum projects"
+              ]
+          },
+          {
+              "skill_name": "Object-oriented programming (OOP)",
+              "confidence_score": 90,
+              "jd_requirement_level": "critical",
+              "cv_proficiency_level": "advanced",
+              "match_quality": "strong",
+              "evidence": [
+                  "Solid understanding and application in Java"
+              ]
+          },
+          {
+              "skill_name": "HTML, CSS, JavaScript",
+              "confidence_score": 85,
+              "jd_requirement_level": "nice to have",
+              "cv_proficiency_level": "intermediate",
+              "match_quality": "good",
+              "evidence": [
+                  "Experience with front-end technologies and frameworks"
+              ]
+          }
+      ],
+      "missing_critical_skills": [
+          {
+              "skill_name": "Microservices & Cloud Environments",
+              "impact_level": "high",
+              "priority": "high",
+              "suggested_learning_path": "Enroll in online courses related to AWS or Azure",
+              "can_be_learned_quickly": false,
+              "alternative_skills": []
+          },
+          {
+              "skill_name": "CI/CD Pipelines",
+              "impact_level": "medium",
+              "priority": "medium",
+              "suggested_learning_path": "Learn tools like Jenkins or GitHub Actions",
+              "can_be_learned_quickly": true,
+              "alternative_skills": []
+          }
+      ],
+      "level_gap_analysis": {
+          "target_level": "junior",
+          "candidate_current_level": "junior",
+          "level_gap": "none",
+          "key_competencies_missing": [],
+          "development_areas": [],
+          "estimated_time_to_readiness": null
+      },
+      "strong_areas": [
+          {
+              "area_name": "Backend Development Expertise",
+              "description": "Demonstrated proficiency in backend development using Java and Spring.",
+              "exceeds_requirement_by": "1-2 years of practical experience",
+              "competitive_advantage": true
+          },
+          {
+              "area_name": "Team Leadership Skills",
+              "description": "Experience leading a development team, which is a significant advantage for junior roles.",
+              "exceeds_requirement_by": "Robust leadership experience in project settings",
+              "competitive_advantage": true
+          }
+      ],
+      "red_flags": [
+          {
+              "concern": "Invalid associations with KMS Technology and Allianz Philippines.",
+              "severity": "high",
+              "potential_impact": "Raises concerns about the veracity of claimed experience.",
+              "mitigation_strategy": "Provide verifiable references or adjustments to CV."
+          }
+      ],
+      "readiness_assessment": {
+          "overall_readiness": "ready",
+          "readiness_score": 76,
+          "key_blockers": [
+              "Insufficient experience in cloud technologies and CI/CD processes"
+          ],
+          "quick_wins": [
+              "Utilize strong Java and Spring knowledge for immediate contributions"
+          ],
+          "long_term_development": [
+              "Seek opportunities for hands-on projects involving microservices"
+          ],
+          "recommended_timeline": "3-6 months for building critical technology skills"
+      },
+      "total_required_skills": 7,
+      "matched_skills_count": 5,
+      "missing_skills_count": 2,
+      "match_percentage": 71.43,
+      "immediate_actions": [
+          "Consider gaining experience in cloud technologies through personal or work projects",
+          "Investigate opportunities to work with CI/CD tools and practices"
+      ],
+      "skill_development_plan": [
+          "Pursue certifications in cloud platforms to enhance employability",
+          "Engage in teamwork environments to further leverage leadership skills"
+      ],
+      "interview_focus_areas": [
+          "Explore experiences related to team leadership and project contributions",
+          "Discuss understanding of microservices and cloud initiatives"
+      ],
+      "status": "completed"
+  },
+  "question_generator": {
+      "questions": [
+          {
+              "question_id": "Q1-CORE-JAVA-OOP",
+              "category": "CORE KNOWLEDGE",
+              "difficulty_level": "Intermediate",
+              "question_text": "Explain with examples the four fundamental principles of object-oriented programming (OOP) as applied in Java. Relate your answer to your own project experience.",
+              "context": null,
+              "expected_answer": "The four fundamental OOP principles are Encapsulation, Abstraction, Inheritance, and Polymorphism. Encapsulation is realized in Java by keeping fields private and providing public getters/setters. Abstraction hides complex details using abstract classes or interfaces, letting users interact with simpler APIs; project modules often use interfaces for service abstraction. Inheritance allows subclasses to reuse code from superclasses using the extends keyword, as seen in custom domain models. Polymorphism lets code manipulate objects of different classes that share a superclass, typically through method overriding or interface implementation. In projects, these principles improve modularity and maintainability. Detailed examples and personal applications should be included.",
+              "evaluation_rubric": {
+                  "clarity": "Definitions are clear and contextually explained.",
+                  "accuracy": "Correct Java analogies or syntax provided.",
+                  "depth": "Links to personal/project experience convincingly.",
+                  "practical_application": "Illustrates how these principles solved real development problems."
+              },
+              "scoring_guide": {
+                  "score_1": "Lists principles with little or inaccurate explanation.",
+                  "score_2": "Explains principles but mainly in abstract, without Java connections.",
+                  "score_3": "Connects Java constructs with principles but lacks depth or examples.",
+                  "score_4": "Provides clear real-world Java examples and usage.",
+                  "score_5": "Delivers comprehensive, insightful, and project-driven explanation."
+              },
+              "follow_up_questions": [
+                  "Can you give a specific instance where choosing abstraction simplified your codebase?",
+                  "Describe a situation where inheritance posed a maintenance challenge."
+              ],
+              "time_allocation": 7,
+              "skills_assessed": [
+                  "OOP",
+                  "Java Core",
+                  "Analytical Thinking"
+              ]
+          },
+          {
+              "question_id": "Q2-CORE-SPRING-STACK",
+              "category": "CORE KNOWLEDGE",
+              "difficulty_level": "Intermediate",
+              "question_text": "What are the main Spring modules used in enterprise Java development, and how do they integrate to build scalable applications?",
+              "context": null,
+              "expected_answer": "Critical modules include Spring Core (for dependency injection), Spring MVC (web layer), Spring Data (database access), Spring Security (authentication and authorization), and Spring Boot (simplifies setup and configuration). These modules work together with Spring ORM (integrates JPA/Hibernate) for robust data handling. Integration ensures clean separation of concerns and rapid development: Spring Boot auto-configures, Spring MVC handles REST endpoints, and Security/ORM modules handle security and persistence. In projects, this modular approach leads to cleaner architecture and easier testing.",
+              "evaluation_rubric": {
+                  "clarity": "Lists modules with purpose and order.",
+                  "accuracy": "Matches each module to correct usage scenario.",
+                  "depth": "Describes integration for enterprise scale.",
+                  "practical_application": "Mentions real cases where several modules are combined."
+              },
+              "scoring_guide": {
+                  "score_1": "Names few relevant modules or mismatches their purposes.",
+                  "score_2": "Provides superficial listing, lacks integration ideas.",
+                  "score_3": "Explains modules, touches on interplay.",
+                  "score_4": "Shows good grasp of modular integration and real use.",
+                  "score_5": "Demonstrates broad, deep understanding and clear project-based examples."
+              },
+              "follow_up_questions": [
+                  "Which module did you find most challenging to learn and why?",
+                  "How does Spring Boot accelerate your workflow compared to Spring Core?"
+              ],
+              "time_allocation": 7,
+              "skills_assessed": [
+                  "Spring Framework",
+                  "Systems Architecture"
+              ]
+          },
+          {
+              "question_id": "Q3-PRACTICAL-REST-ENDPOINT",
+              "category": "PRACTICAL SKILLS",
+              "difficulty_level": "Intermediate",
+              "question_text": "Walk me through how you would design and implement a Spring Boot RESTful endpoint to fetch insurance policy data by policy number, ensuring validation and error handling.",
+              "context": null,
+              "expected_answer": "Start by creating a @RestController with a method annotated with @GetMapping that accepts the policy number as a path variable. Input should be validated (e.g., not empty). The method calls a service, which interacts with a repository using Spring Data JPA to fetch the entity. Use ResponseEntity to return the result and appropriate status codes (200 for success, 404 if not found). Exception handling is centralized with @ControllerAdvice to capture and report errors cleanly. Validation annotations and meaningful error messages improve client experience.",
+              "evaluation_rubric": {
+                  "clarity": "Step-by-step approach, from endpoint to error.",
+                  "accuracy": "Uses correct Spring Boot components and annotations.",
+                  "depth": "Addresses validation and robust error management.",
+                  "practical_application": "Reflects understanding of requirements in enterprise insurance contexts."
+              },
+              "scoring_guide": {
+                  "score_1": "Describes generic endpoint, no validation/error handling.",
+                  "score_2": "Partial solution, omits major error/validation handling.",
+                  "score_3": "Complete flow but lacks details for robustness.",
+                  "score_4": "Strong, precise, follows best practices.",
+                  "score_5": "Detailed, anticipates edge cases, and thoroughly integrated."
+              },
+              "follow_up_questions": [
+                  "How would you secure this endpoint from unauthorized access?",
+                  "How might you handle large data volumes or add pagination?"
+              ],
+              "time_allocation": 9,
+              "skills_assessed": [
+                  "Spring Boot",
+                  "REST",
+                  "Validation",
+                  "Error Handling"
+              ]
+          },
+          {
+              "question_id": "Q4-PRACTICAL-FRONTEND-API",
+              "category": "PRACTICAL SKILLS",
+              "difficulty_level": "Beginner",
+              "question_text": "Describe how you would develop a basic frontend page using HTML, CSS, and JavaScript (or Angular) to display insurance policy data retrieved from a backend REST API.",
+              "context": null,
+              "expected_answer": "Design an HTML structure for displaying fields (policy number, holder name, etc.). Use CSS or Bootstrap for layout and responsive design. JavaScript or Angular would fetch data via AJAX/http requests, then parse and display the result dynamically. Error handling should show user-friendly messages for failed API calls. Incorporate input fields for users to query by policy number if needed.",
+              "evaluation_rubric": {
+                  "clarity": "Outlines frontend and API integration process clearly.",
+                  "accuracy": "Uses correct web technologies and conventions.",
+                  "depth": "Mentions both display and error handling aspects.",
+                  "practical_application": "Considers insurance data scenarios."
+              },
+              "scoring_guide": {
+                  "score_1": "Describes static UI, omits backend/API integration.",
+                  "score_2": "Mentions fetching data, skips UI or handling feedback.",
+                  "score_3": "Functional flow, minor gaps in validation/UX.",
+                  "score_4": "Solid, responsive UI with error management.",
+                  "score_5": "Highly practical, robust and user-focused solution."
+              },
+              "follow_up_questions": [
+                  "How would you test that your frontend handles backend errors gracefully?",
+                  "What would you do to ensure accessibility and mobile responsiveness?"
+              ],
+              "time_allocation": 8,
+              "skills_assessed": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "Angular",
+                  "API Consumption"
+              ]
+          },
+          {
+              "question_id": "Q5-TOOLS-GIT-WORKFLOW",
+              "category": "TOOLS & TECHNOLOGY",
+              "difficulty_level": "Beginner",
+              "question_text": "Explain your typical Git workflow in a team environment. How do you manage branches, code reviews, and resolve conflicts?",
+              "context": null,
+              "expected_answer": "Work starts by pulling the current main branch and creating feature branches for new tasks. Frequent commits with meaningful messages are made. Changes are pushed and merged through pull requests, enabling code review by peers. In case of merge conflicts, discussion and careful resolution with teammates ensure no critical changes get lost. Frequent synchronization and communication are key to minimizing conflicts and maintaining code quality.",
+              "evaluation_rubric": {
+                  "clarity": "Describes steps logically and sequentially.",
+                  "accuracy": "References correct Git concepts and terms.",
+                  "depth": "Covers branching, review, and conflict resolution.",
+                  "practical_application": "Applies to real project practices."
+              },
+              "scoring_guide": {
+                  "score_1": "Lacks structure, uses Git incorrectly.",
+                  "score_2": "Explains some steps but misses collaboration.",
+                  "score_3": "General workflow, some real-team context.",
+                  "score_4": "Clear, collaborative, covers reviews/conflits.",
+                  "score_5": "Proactive, anticipates common issues and best practices."
+              },
+              "follow_up_questions": [
+                  "Have you used specific Git branching strategies like GitFlow?",
+                  "Can you describe a real situation where you resolved a complex conflict?"
+              ],
+              "time_allocation": 6,
+              "skills_assessed": [
+                  "Git",
+                  "Version Control",
+                  "Teamwork"
+              ]
+          },
+          {
+              "question_id": "Q6-TOOLS-JENKINS-CICD",
+              "category": "TOOLS & TECHNOLOGY",
+              "difficulty_level": "Intermediate",
+              "question_text": "What is Jenkins, and how would you set up a CI/CD pipeline for a Spring Boot application? Describe the key steps involved.",
+              "context": null,
+              "expected_answer": "Jenkins automates code integration, testing, and deployment. Setup involves installing Jenkins, connecting it to your version control (Git), configuring a build job that triggers on commits, and defining pipeline steps (e.g., build with Maven, run tests, produce artifacts). If builds pass, deploy to a testing environment, then to production. Use Jenkinsfiles for pipeline-as-code, and configure notifications for build status. Each stage should include error handling and logs for traceability.",
+              "evaluation_rubric": {
+                  "clarity": "Lists steps needed, follows clear order.",
+                  "accuracy": "Uses correct Jenkins concepts (jobs, pipelines).",
+                  "depth": "Mentions integration with tools and error checking.",
+                  "practical_application": "Relevant to Spring Boot environments."
+              },
+              "scoring_guide": {
+                  "score_1": "Names Jenkins but can't articulate process.",
+                  "score_2": "Lists some stages, lacks completeness.",
+                  "score_3": "Explains flow but details omitted for CI/CD.",
+                  "score_4": "Full pipeline from code to deploy with monitoring.",
+                  "score_5": "Advanced, covers rollback, parallelization, config management."
+              },
+              "follow_up_questions": [
+                  "How would you add automated code quality checks to this pipeline?",
+                  "What are common reasons for failed builds and how do you handle them?"
+              ],
+              "time_allocation": 8,
+              "skills_assessed": [
+                  "Jenkins",
+                  "CI/CD",
+                  "Spring Boot",
+                  "Automation"
+              ]
+          },
+          {
+              "question_id": "Q7-SCENARIO-LEADERSHIP-CHALLENGE",
+              "category": "SCENARIO-BASED / PROBLEM-SOLVING",
+              "difficulty_level": "Intermediate",
+              "question_text": "Describe a situation where you led a team to deliver a project feature. What challenges did you face, and how did you ensure the team stayed on track?",
+              "context": null,
+              "expected_answer": "Clear task delegation according to skill set, frequent synchronization with daily standups, and using Agile management tools ensured alignment and progress. Challenges might have included tight deadlines, knowledge gaps, or conflicting priorities. Overcoming these required re-planning, open communication, mentoring/coaching, and focusing the team on priorities. Tracking progress, addressing blockers quickly, and supporting team morale were key.",
+              "evaluation_rubric": {
+                  "clarity": "Chronological recounting, detailed and precise.",
+                  "accuracy": "Describes concrete actions and results.",
+                  "depth": "Shows understanding of people/process management.",
+                  "practical_application": "Relevance to insurance or software project context."
+              },
+              "scoring_guide": {
+                  "score_1": "Generic description, no leadership or outcome.",
+                  "score_2": "Mentions challenges, little action taken.",
+                  "score_3": "Addresses issues with some real planning.",
+                  "score_4": "Thorough in proactive management and solutions.",
+                  "score_5": "Insightful, with lessons learned and results demonstrated."
+              },
+              "follow_up_questions": [
+                  "How did you balance code quality with meeting deadlines?",
+                  "What tools or techniques did you use for tracking progress?"
+              ],
+              "time_allocation": 8,
+              "skills_assessed": [
+                  "Leadership",
+                  "Project Management",
+                  "Problem-Solving"
+              ]
+          },
+          {
+              "question_id": "Q8-SCENARIO-LEARNING-GAP",
+              "category": "SCENARIO-BASED / PROBLEM-SOLVING",
+              "difficulty_level": "Intermediate",
+              "question_text": "Given limited experience with microservices and cloud, how would you ramp up to make immediate contributions if your next project required these skills?",
+              "context": null,
+              "expected_answer": "I would start with online tutorials and courses focused on Spring Boot microservices and a chosen cloud platform (AWS/Azure). I’d seek out sample projects to get hands-on exposure and consult with more experienced colleagues for guidance. I’d volunteer for small, manageable tasks within the microservices/cloud domain. Participation in team discussions and code reviews would accelerate learning, while regular self-assessment and documenting my progress ensures I’m on track.",
+              "evaluation_rubric": {
+                  "clarity": "Details a methodical, proactive plan.",
+                  "accuracy": "Mentions relevant learning resources and peer interaction.",
+                  "depth": "Addresses practical experience-building steps.",
+                  "practical_application": "Maps plan directly to project needs."
+              },
+              "scoring_guide": {
+                  "score_1": "Vague or non-specific upskilling plan.",
+                  "score_2": "Mentions passive learning, lacks applied tasks.",
+                  "score_3": "Shows awareness of resources, lacks structure.",
+                  "score_4": "Comprehensive, includes team engagement.",
+                  "score_5": "Highly proactive, with feedback loops and self-measurement."
+              },
+              "follow_up_questions": [
+                  "How would you share your learning with your team?",
+                  "What criteria would indicate you’re ready to lead microservice tasks?"
+              ],
+              "time_allocation": 7,
+              "skills_assessed": [
+                  "Self-Directed Learning",
+                  "Microservices",
+                  "Cloud Adaptability"
+              ]
+          },
+          {
+              "question_id": "Q9-PROCESS-AGILE-CEREMONY",
+              "category": "PROCESS & BEST PRACTICES",
+              "difficulty_level": "Beginner",
+              "question_text": "List Agile Scrum ceremonies. Describe how you, as a developer, contribute positively in each ceremony.",
+              "context": null,
+              "expected_answer": "Key ceremonies are Sprint Planning (defining sprint backlog), Daily Standup (reporting progress and blockers), Sprint Review (demonstrating completed work), and Sprint Retrospective (process improvement). In Planning, I help estimate and commit to tasks. In Standups, I communicate clearly about progress. For Reviews, I present features and get stakeholder feedback. In Retrospectives, I suggest actionable improvements for future sprints.",
+              "evaluation_rubric": {
+                  "clarity": "Correctly names ceremonies; clear contribution per each.",
+                  "accuracy": "Roles match standard Scrum practices.",
+                  "depth": "Reflects real-world team behavior.",
+                  "practical_application": "Connects to insurance/SaaS team realities."
+              },
+              "scoring_guide": {
+                  "score_1": "Few ceremonies or unclear developer role.",
+                  "score_2": "Partial listing, minimal contribution detail.",
+                  "score_3": "Covers all ceremonies but vague actions.",
+                  "score_4": "Clear, realistic workflow participation.",
+                  "score_5": "Outstanding—real examples, improvements made."
+              },
+              "follow_up_questions": [
+                  "Which ceremony brings the most value in your experience?",
+                  "How do you help foster a culture of constructive feedback in Retros?"
+              ],
+              "time_allocation": 6,
+              "skills_assessed": [
+                  "Agile",
+                  "Scrum",
+                  "Team Collaboration"
+              ]
+          },
+          {
+              "question_id": "Q10-PROCESS-CODE-QUALITY",
+              "category": "PROCESS & BEST PRACTICES",
+              "difficulty_level": "Intermediate",
+              "question_text": "What steps and tools do you use to ensure code quality and maintainability in Java/Spring projects delivered as a team?",
+              "context": null,
+              "expected_answer": "Follow style guides and naming conventions; modularize code for reuse; enforce code reviews; implement automated unit/integration tests with JUnit or Mockito; run static analysis/linters (e.g., SonarQube); keep automated build tools (Maven) configured for managing dependencies. Documentation and regular retrospectives help the team refine practices. Quality is monitored throughout development, not just before release.",
+              "evaluation_rubric": {
+                  "clarity": "Lists and explains practices/tools clearly.",
+                  "accuracy": "Most tools/processes reflect Java/Spring best practices.",
+                  "depth": "Details routine and automation for continuous quality.",
+                  "practical_application": "Maps activities directly to team project cycles."
+              },
+              "scoring_guide": {
+                  "score_1": "Lists few or mostly generic practices.",
+                  "score_2": "Describes several practices but little tooling.",
+                  "score_3": "Good basics, lacking some depth or automation.",
+                  "score_4": "Complete, includes peer review and CI/CD.",
+                  "score_5": "Advanced—proactive quality, tool breadth, ongoing learning."
+              },
+              "follow_up_questions": [
+                  "What code review tools have you used in your last project?",
+                  "How would you improve quality standards in a legacy module?"
+              ],
+              "time_allocation": 7,
+              "skills_assessed": [
+                  "Code Quality",
+                  "Testing",
+                  "DevOps"
+              ]
+          }
+      ],
+      "category_summaries": [
+          {
+              "category": "CORE KNOWLEDGE",
+              "question_count": 2,
+              "total_time": 14,
+              "focus_areas": [
+                  "OOP principles",
+                  "Spring modules and integration"
+              ],
+              "rationale": "Confirms mastery of core Java/Spring backend skills critical for the role."
+          },
+          {
+              "category": "PRACTICAL SKILLS",
+              "question_count": 2,
+              "total_time": 17,
+              "focus_areas": [
+                  "REST API endpoint",
+                  "Frontend to backend integration"
+              ],
+              "rationale": "Validates candidate's ability to deliver business features end-to-end."
+          },
+          {
+              "category": "TOOLS & TECHNOLOGY",
+              "question_count": 2,
+              "total_time": 14,
+              "focus_areas": [
+                  "Version control best practices",
+                  "CI/CD pipeline basics"
+              ],
+              "rationale": "Targets tools that support quality and rapid iteration; aligns with identified skill gaps."
+          },
+          {
+              "category": "SCENARIO-BASED / PROBLEM-SOLVING",
+              "question_count": 2,
+              "total_time": 15,
+              "focus_areas": [
+                  "Team leadership",
+                  "Rapid learning for cloud/microservices"
+              ],
+              "rationale": "Assesses communication, adaptability, and readiness to address missing competencies."
+          },
+          {
+              "category": "PROCESS & BEST PRACTICES",
+              "question_count": 2,
+              "total_time": 13,
+              "focus_areas": [
+                  "Agile team participation",
+                  "Continuous code quality"
+              ],
+              "rationale": "Evaluates knowledge of delivery frameworks and ongoing process discipline."
+          }
+      ],
+      "target_position": "Java Software Engineer (Junior)",
+      "candidate_level": "Junior",
+      "total_interview_time": 73,
+      "interview_focus": [
+          "Java/Spring backend fundamentals",
+          "Full-stack delivery capabilities",
+          "CI/CD and cloud learning trajectory",
+          "Teamwork and leadership authenticity"
+      ],
+      "strengths_to_validate": [
+          "Proficient Java and Spring engineering",
+          "Team leadership and task coordination",
+          "Experience in Agile processes"
+      ],
+      "gaps_to_assess": [
+          "Hands-on microservices/cloud projects",
+          "Real CI/CD development and troubleshooting"
+      ],
+      "red_flags_to_investigate": [
+          "Validity of client and project associations (employment verification)",
+          "Depth of self-reported leadership responsibilities"
+      ],
+      "core_knowledge_count": 2,
+      "practical_skills_count": 2,
+      "tools_technology_count": 2,
+      "scenario_problem_solving_count": 2,
+      "process_best_practices_count": 2,
+      "interview_strategy": "Begin with core and practical skills relevant to key deliverables. Explore tool fluency and address known gaps. Use scenario questions to distinguish real project experience and problem-solving. Reserve time for process-focused discussion at the end. Address red flags rigorously and observe communication clarity throughout.",
+      "key_decision_points": [
+          "Are core Java/Spring skills robust and practical?",
+          "Is the candidate’s project experience and team role credible?",
+          "Are technical gaps easily addressable given the learning mindset?",
+          "Does the candidate fit an Agile, rapidly iterating team?"
+      ],
+      "preparation_notes": [
+          "Have follow-ups to clarify timeline, deliverables, and team setup.",
+          "Be alert to inconsistencies around employment and responsibility.",
+          "Press for specifics—names, technologies, outcomes.",
+          "Balance core question depth and candidate engagement."
+      ],
+      "status": "completed"
+  }
+}
